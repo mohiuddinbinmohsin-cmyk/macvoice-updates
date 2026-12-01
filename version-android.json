@@ -1,1 +1,9 @@
-{"apk_b64":"VoiceToText.apk.b64","build":76,"notes":"Copy করে অনুবাদ দেখার system-টা সরিয়ে দিলাম — তোমার ফোনে ওটা কাজ করেনি (তুমি যেমন বললে) • রইল শুধু যেগুলো কাজ করে: লেখার পরে ✨ Translate, লেখা select করলে পাশে 🌐 আইকন, selection menu-তে JM Translate, আর Share menu-তে JM Translate","rollback_apk_b64":"VoiceToText-rollback.apk.b64","rollback_build":77,"rollback_version":"1.58","version":"1.59"}
+{
+  "version": "1.60",
+  "build": 78,
+  "apk_b64": "VoiceToText.apk.b64",
+  "rollback_version": "1.59",
+  "rollback_build": 79,
+  "rollback_apk_b64": "VoiceToText-rollback.apk.b64",
+  "notes": "এবার নতুন: সমস্যার অটো-রিপোর্ট — কার ফোনে অ্যাপের কী সমস্যা হচ্ছে, আমি নিজেই দেখতে পাব, পরের আপডেটে সেগুলো আগে ঠিক করব (More ট্যাবে 📟 Problem Reports: নাম দেওয়া, on/off, test বাটন) • শুধু technical তথ্য যায়, তোমার বলা/লেখা কোনো কথা কখনো যায় না • ✨ সুন্দর করে লেখো আরও নির্ভুল — প্রশ্ন এখন প্রশ্নই থাকে, আমি/তুমি বদলায় না, নতুন কথা বানায় না • ✨ অনুবাদ/লেখা-বদলের জন্য এখন সবচেয়ে শক্তিশালী model-টা আগে চেষ্টা করে"
+}
