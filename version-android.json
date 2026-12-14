@@ -1,9 +1,6 @@
 {
-  "version": "1.60",
-  "build": 78,
+  "version": "1.61",
+  "build": 80,
   "apk_b64": "VoiceToText.apk.b64",
-  "rollback_version": "1.59",
-  "rollback_build": 79,
-  "rollback_apk_b64": "VoiceToText-rollback.apk.b64",
-  "notes": "এবার নতুন: সমস্যার অটো-রিপোর্ট — কার ফোনে অ্যাপের কী সমস্যা হচ্ছে, আমি নিজেই দেখতে পাব, পরের আপডেটে সেগুলো আগে ঠিক করব (More ট্যাবে 📟 Problem Reports: নাম দেওয়া, on/off, test বাটন) • শুধু technical তথ্য যায়, তোমার বলা/লেখা কোনো কথা কখনো যায় না • ✨ সুন্দর করে লেখো আরও নির্ভুল — প্রশ্ন এখন প্রশ্নই থাকে, আমি/তুমি বদলায় না, নতুন কথা বানায় না • ✨ অনুবাদ/লেখা-বদলের জন্য এখন সবচেয়ে শক্তিশালী model-টা আগে চেষ্টা করে"
+  "notes": "এবার নতুন: অফলাইন dictation - Settings-এর Offline card থেকে model download করে switch on করলেই internet ছাড়া লেখা বসবে (প্রথমবার offline engine-ও download হবে) - online লেখা ২ সেকেন্ডে না বসলে offline লেখা বসে যাবে, internet ফিরলে ১৫ সেকেন্ডের মধ্যে online লেখা দিয়ে বদলে যাবে (edit/send করলে আর বদলাবে না) - বাংলা, English আর mixed কথা চলবে"
 }
