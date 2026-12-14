@@ -1,6 +1,9 @@
 {
-  "version": "1.61",
-  "build": 80,
+  "version": "1.62",
+  "build": 82,
   "apk_b64": "VoiceToText.apk.b64",
-  "notes": "এবার নতুন: অফলাইন dictation - Settings-এর Offline card থেকে model download করে switch on করলেই internet ছাড়া লেখা বসবে (প্রথমবার offline engine-ও download হবে) - online লেখা ২ সেকেন্ডে না বসলে offline লেখা বসে যাবে, internet ফিরলে ১৫ সেকেন্ডের মধ্যে online লেখা দিয়ে বদলে যাবে (edit/send করলে আর বদলাবে না) - বাংলা, English আর mixed কথা চলবে"
+  "notes": "Offline ঠিক করা: এখন প্রথমে online চলবে, offline আগে লেখা বসাবে না - online লেখা ৪ সেকেন্ডে না বসলে তখন offline লেখা বসবে, internet না থাকলে সরাসরি offline - বাংলা offline quality বাড়ানো হয়েছে",
+  "rollback_version": "1.61",
+  "rollback_build": 83,
+  "rollback_apk_b64": "VoiceToText-rollback.apk.b64"
 }
