@@ -1,1 +1,1 @@
-{"build":29,"notes":"✨ Rewrites now run on the strongest model: the rewrite chain's top slot is fixed to Gemini 4 Hydrogen (was: flash-lite first, which mangled a rewrite). Dictation polish is unchanged — still flash-lite first for speed.","version":"2.27","zip_b64":"WindowsVoice.zip.b64"}
+{"build":30,"notes":"AI polish now has a 4-second total deadline: if polish is slow, the raw transcript is delivered instead of waiting. Quality guard and per-model polish diagnostics added. Rewrite Hydrogen chain unchanged.","version":"2.28","zip_b64":"WindowsVoice.zip.b64"}
