@@ -1,9 +1,9 @@
 {
-  "version": "1.62",
-  "build": 82,
+  "version": "1.63",
+  "build": 84,
   "apk_b64": "VoiceToText.apk.b64",
-  "notes": "Offline ঠিক করা: এখন প্রথমে online চলবে, offline আগে লেখা বসাবে না - online লেখা ৪ সেকেন্ডে না বসলে তখন offline লেখা বসবে, internet না থাকলে সরাসরি offline - বাংলা offline quality বাড়ানো হয়েছে",
-  "rollback_version": "1.61",
-  "rollback_build": 83,
+  "notes": "Polish আটকে গেলে আর অপেক্ষা নয় - AI polish সর্বোচ্চ ৪ সেকেন্ড, তারপর আসল লেখা বসে যাবে - Test Dictation-এও offline ৪ সেকেন্ডের নিয়ম চলবে",
+  "rollback_version": "1.62",
+  "rollback_build": 85,
   "rollback_apk_b64": "VoiceToText-rollback.apk.b64"
 }
